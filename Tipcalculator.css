@@ -1,0 +1,247 @@
+@font-face {
+  font-family: 'Space-Mono';
+  font-weight: 400;
+  src: url('../Tip-calculator-font/Space_Mono/SpaceMono-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'Space-Mono';
+  font-weight: 700;
+  src: url('../Tip-calculator-font/Space_Mono/SpaceMono-Bold.ttf');
+}
+
+.Tipcalculator {
+  font-family: 'Space-Mono';
+  font-weight: 700;
+  background-color: hsl(185, 41%, 84%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo-img {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.main-sec {
+  background-color: white;
+  width: 100%;
+  max-width: 780px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.bar-text input,
+.Numbers-bar input {
+  flex: 1;
+  border: none;
+  outline: 0;
+  background-color: hsl(186, 20%, 90%);
+  cursor: pointer;
+  width: 100%;
+}
+
+.bar-text,
+.Numbers-bar {
+  border: 1px solid hsl(186, 20%, 90%);
+  width: 100%;
+  max-width: 300px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(186, 20%, 90%);
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.bar-text:hover,
+.Numbers-bar:hover {
+  border-color: hsl(172, 67%, 45%);
+}
+
+.sec1 {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+}
+
+.sec2 {
+  background-color: hsl(183, 100%, 15%);
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.Tip-amount,
+.Total-value {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.tip-btns {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tip-btns button {
+  width: 90px;
+  height: 40px;
+  margin: 10px 10px 0 0;
+  font-size: 15px;
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Space-Mono';
+  font-weight: 700;
+}
+
+.tip-btns button.active-tip {
+  background-color: hsl(172, 67%, 45%);
+  color: white;
+}
+
+.custom-input {
+  width: 90px;
+  height: 40px;
+  margin: 10px 10px 0 0;
+  border-radius: 5px;
+  border: 2px solid hsl(172, 67%, 45%);
+  outline: none;
+  text-align: center;
+  background-color: white;
+  font-size: 15px;
+  color: hsl(183, 100%, 15%);
+}
+
+.value {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(172, 67%, 45%);
+}
+
+.value svg {
+  font-size: 25px;
+}
+
+.reset-btn button {
+  text-align: center;
+  border: 2px solid hsl(172, 67%, 45%);
+  background-color: hsl(172, 67%, 45%);
+  width: 100%;
+  max-width: 300px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  margin-left: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Space-Mono';
+  font-weight: 700;
+  color:hsl(183, 100%, 15%) ;
+}
+
+.reset-btn button.reset-active {
+  background-color: aqua;
+  border: 2px solid hsl(183, 100%, 15%);
+  color: white;
+}
+
+/* Remove number input arrows */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* --------- MEDIA QUERIES --------- */
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .main-sec {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sec1,
+  .sec2 {
+    max-width: 100%;
+  }
+
+  .Tipcalculator {
+    padding: 10px;
+  }
+
+  .reset-btn button {
+    margin-left: 190px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .main-sec {
+    width: 100%;
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .bar-text,
+  .Numbers-bar,
+  .custom-input,
+  .tip-btns button {
+    width: 100%;
+    max-width: none;
+  }
+
+  .tip-btns {
+    flex-direction: column;
+  }
+
+  .sec2 {
+    padding: 15px;
+    margin-top: 15px;
+  }
+}
+
+@media (width:425px) {
+  .reset-btn button {
+    margin-left: 30px;
+  }
+}
+
+@media (width:375px) {
+  .reset-btn button {
+    margin-left: 0px;
+  }
+}
+
+@media (width:320px) {
+  .reset-btn button {
+    margin-left: 0px;
+  }
+}
